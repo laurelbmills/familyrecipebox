@@ -1,7 +1,7 @@
 {
  "name": "The Family Recipe Box",
  "site": "https://familyrecipes.millsmanor.org/",
- "count": 562,
+ "count": 565,
  "recipes": [
   {
    "id": "bread-bowls",
@@ -10270,6 +10270,40 @@
    ]
   },
   {
+   "id": "quick-butter-chicken",
+   "title": "Quick Butter Chicken",
+   "url": "https://familyrecipes.millsmanor.org/#recipe/quick-butter-chicken",
+   "category": "Main Dishes",
+   "categoryKey": "main",
+   "subcategory": "Chicken & Turkey",
+   "serves": "4 servings",
+   "time": "20 min",
+   "timeIsEstimate": true,
+   "calories": null,
+   "macros": null,
+   "tags": [
+    "Quick Cook"
+   ],
+   "source": null,
+   "ingredients": [
+    "1½ lb. chicken breast, cut into 1-inch cubes",
+    "1 tsp. salt",
+    "1 tsp. garam masala",
+    "1 Tbs. butter",
+    "1 jar (about 15 oz.) butter chicken sauce",
+    "¾ cup heavy cream",
+    "Rice and naan, to serve"
+   ],
+   "directions": [
+    "Toss the chicken with the salt and garam masala.",
+    "Melt the butter in a large skillet over medium-high. Brown the chicken about 5 minutes. It finishes cooking in the sauce, so move it to a plate.",
+    "Pour the jar of butter chicken sauce into the skillet and warm it through.",
+    "Stir in the cream and return the chicken. Simmer 8 to 10 minutes, until the chicken reaches 165°F.",
+    "Taste, add salt if it needs it, and serve over rice with naan.",
+    "Pick a mild jar if Luke is eating it."
+   ]
+  },
+  {
    "id": "roasted-winter-squash-sausage",
    "title": "Roasted Winter Squash & Sausage",
    "url": "https://familyrecipes.millsmanor.org/#recipe/roasted-winter-squash-sausage",
@@ -10372,6 +10406,90 @@
     "Remove the pork from the skillet. Add the remaining tbsp of olive oil, the onions, and the apples, along with the sage, rosemary, and thyme. Sauté 5 minutes.",
     "Add the broth to the skillet and return the pork chops. Mix to combine, turn the heat to medium-low, and simmer 3–4 minutes.",
     "Serve ½ c rice with 1 pork chop and ¼ of the apples and onions."
+   ]
+  },
+  {
+   "id": "slow-cooker-birria-tacos",
+   "title": "Slow Cooker Birria Tacos",
+   "url": "https://familyrecipes.millsmanor.org/#recipe/slow-cooker-birria-tacos",
+   "category": "Main Dishes",
+   "categoryKey": "main",
+   "subcategory": "Tacos, Wraps & Sandwiches",
+   "serves": "4 to 6 servings",
+   "time": "8 hr",
+   "timeIsEstimate": true,
+   "calories": null,
+   "macros": null,
+   "tags": [
+    "Make Ahead",
+    "Crowd Pleaser"
+   ],
+   "source": null,
+   "ingredients": [
+    "3 lb. chuck roast, cut into 4 big chunks",
+    "2 tsp. salt",
+    "1 tsp. black pepper",
+    "1 cup frozen diced onion",
+    "4 frozen garlic cubes",
+    "2 chipotles in adobo, plus 1 Tbs. of the sauce",
+    "1 can (14.5 oz.) diced tomatoes",
+    "2 cups beef broth",
+    "2 tsp. cumin",
+    "2 tsp. dried oregano",
+    "1 tsp. smoked paprika",
+    "1 bay leaf",
+    "1 Tbs. apple cider vinegar",
+    "12 to 16 corn tortillas",
+    "2 cups shredded mozzarella or Oaxaca cheese",
+    "To serve:",
+    "Diced fresh onion, cilantro, lime wedges"
+   ],
+   "directions": [
+    "Season the beef with the salt and pepper and put it in the slow cooker.",
+    "Blend the onion, garlic, chipotles, adobo sauce, tomatoes, 1 cup of the broth, cumin, oregano, paprika and vinegar until smooth. Pour it over the beef.",
+    "Add the rest of the broth and the bay leaf. Cook on low 8 hours, or high 5 hours.",
+    "Lift out the beef and shred it with two forks. Discard the bay leaf. Keep the broth warm for dipping.",
+    "Heat a nonstick skillet over medium. Dip a tortilla in the red fat floating on top of the broth.",
+    "Lay the tortilla in the skillet. Add cheese and beef to one half. Fold and cook 2 to 3 minutes per side, until crisp.",
+    "Serve with a cup of broth for dipping, plus onion, cilantro and lime.",
+    "No blender? Skip step 2, add everything whole, and mash the tomatoes and chipotles with a fork once the beef is done."
+   ]
+  },
+  {
+   "id": "smash-burger-tacos",
+   "title": "Smash Burger Tacos",
+   "url": "https://familyrecipes.millsmanor.org/#recipe/smash-burger-tacos",
+   "category": "Main Dishes",
+   "categoryKey": "main",
+   "subcategory": "Tacos, Wraps & Sandwiches",
+   "serves": "4 servings (8 tacos)",
+   "time": "20 min",
+   "timeIsEstimate": true,
+   "calories": null,
+   "macros": null,
+   "tags": [
+    "Quick Cook"
+   ],
+   "source": null,
+   "ingredients": [
+    "1 lb. ground beef or ground turkey",
+    "1 tsp. salt",
+    "½ tsp. black pepper",
+    "1 tsp. garlic powder",
+    "8 small (6-inch) flour tortillas",
+    "8 slices American cheese",
+    "2 cups shredded lettuce",
+    "Dill pickle slices",
+    "½ cup burger sauce (store-bought, or Thousand Island)"
+   ],
+   "directions": [
+    "Mix the meat with the salt, pepper and garlic powder. Divide into 8 balls.",
+    "Press each ball into a thin, even layer across one tortilla, edge to edge.",
+    "Heat a large skillet or griddle over medium-high.",
+    "Lay the tortillas meat-side down and cook 3 minutes, until browned.",
+    "Flip, add a slice of cheese, and cook 1 to 2 minutes until the tortilla crisps.",
+    "Top with lettuce, pickles and burger sauce. Fold and serve.",
+    "Using ground turkey? Add 1 tsp. oil to the pan. Turkey sticks more than beef."
    ]
   },
   {
